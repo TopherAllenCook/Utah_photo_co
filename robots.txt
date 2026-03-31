@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://topherallenco.github.io/utah_photo_co/sitemap.xml

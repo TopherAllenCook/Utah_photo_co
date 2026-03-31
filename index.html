@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Utah Photo Co | Professional Wedding & Engagement Photography</title>
+  <meta name="description" content="Utah Photo Co specializes in stunning wedding, engagement, and portrait photography across Utah and beyond. Capturing your most meaningful moments with an artistic eye.">
+  <meta name="keywords" content="Utah photographer, wedding photography, engagement photography, portrait photographer, Salt Lake City photographer, Utah wedding photographer">
+  <meta name="author" content="Utah Photo Co">
+  <link rel="canonical" href="https://topherallenco.github.io/utah_photo_co/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://topherallenco.github.io/utah_photo_co/">
+  <meta property="og:title" content="Utah Photo Co | Professional Wedding & Engagement Photography">
+  <meta property="og:description" content="Capturing your most meaningful moments with an artistic eye. Professional wedding, engagement, and portrait photography across Utah and beyond.">
+  <meta property="og:image" content="https://topherallenco.github.io/utah_photo_co/Breen_Coley_Engagement_1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Utah Photo Co">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Utah Photo Co | Professional Wedding & Engagement Photography">
+  <meta name="twitter:description" content="Capturing your most meaningful moments with an artistic eye. Professional wedding, engagement, and portrait photography.">
+  <meta name="twitter:image" content="https://topherallenco.github.io/utah_photo_co/Breen_Coley_Engagement_1.jpg">
+
+  <!-- Structured Data - Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Utah Photo Co",
+    "description": "Professional wedding, engagement, and portrait photography across Utah and beyond.",
+    "url": "https://topherallenco.github.io/utah_photo_co/",
+    "image": "https://topherallenco.github.io/utah_photo_co/Breen_Coley_Engagement_1.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "UT",
+      "addressCountry": "US"
+    },
+    "priceRange": "$$",
+    "serviceType": ["Wedding Photography", "Engagement Photography", "Portrait Photography"],
+    "areaServed": {
+      "@type": "State",
+      "name": "Utah"
+    }
+  }
+  </script>
+
+  <!-- Structured Data - Image Gallery -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageGallery",
+    "name": "Engagement Photography Portfolio",
+    "description": "A curated collection of engagement photography by Utah Photo Co.",
+    "url": "https://topherallenco.github.io/utah_photo_co/#portfolio",
+    "image": [
+      {
+        "@type": "ImageObject",
+        "contentUrl": "https://topherallenco.github.io/utah_photo_co/Breen_Coley_Engagement_1.jpg",
+        "name": "Engagement portrait session",
+        "description": "Couple engagement portrait by Utah Photo Co"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --color-bg: #faf9f7;
+      --color-text: #2c2c2c;
+      --color-text-light: #6b6b6b;
+      --color-accent: #8b7355;
+      --color-accent-light: #c4a882;
+      --color-white: #ffffff;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      color: var(--color-text);
+      background-color: var(--color-bg);
+      line-height: 1.6;
+    }
+
+    /* Navigation */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(250, 249, 247, 0.95);
+      backdrop-filter: blur(10px);
+      z-index: 100;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    nav .logo {
+      font-size: 1.25rem;
+      font-weight: normal;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--color-text);
+      text-decoration: none;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--color-text-light);
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: color 0.3s;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      color: var(--color-accent);
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      background: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.3)),
+        url('Breen_Coley_Engagement_1.jpg') center/cover no-repeat;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 4rem);
+      font-weight: normal;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--color-white);
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      color: rgba(255, 255, 255, 0.9);
+      font-style: italic;
+      max-width: 600px;
+    }
+
+    .hero .cta {
+      margin-top: 2rem;
+      display: inline-block;
+      padding: 0.75rem 2.5rem;
+      border: 1px solid var(--color-white);
+      color: var(--color-white);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-size: 0.85rem;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .hero .cta:hover,
+    .hero .cta:focus {
+      background: var(--color-white);
+      color: var(--color-text);
+    }
+
+    /* Sections */
+    section {
+      padding: 5rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 1rem;
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: normal;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--color-text-light);
+      margin-bottom: 3rem;
+      font-style: italic;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* About */
+    #about .about-content {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    #about p {
+      margin-bottom: 1.5rem;
+      color: var(--color-text-light);
+    }
+
+    /* Portfolio Grid */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1rem;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      aspect-ratio: 3/4;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.03);
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .service-card {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      background: var(--color-white);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .service-card h3 {
+      font-size: 1.1rem;
+      font-weight: normal;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .service-card p {
+      color: var(--color-text-light);
+      font-size: 0.95rem;
+    }
+
+    /* Contact */
+    #contact {
+      text-align: center;
+    }
+
+    #contact p {
+      color: var(--color-text-light);
+      margin-bottom: 1rem;
+    }
+
+    #contact a {
+      color: var(--color-accent);
+      text-decoration: none;
+    }
+
+    #contact a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-link {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 2.5rem;
+      border: 1px solid var(--color-accent);
+      color: var(--color-accent);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-size: 0.85rem;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .contact-link:hover,
+    .contact-link:focus {
+      background: var(--color-accent);
+      color: var(--color-white);
+      text-decoration: none;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--color-text-light);
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      border-top: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav ul {
+        gap: 1rem;
+      }
+
+      nav a {
+        font-size: 0.75rem;
+      }
+
+      section {
+        padding: 3rem 1.5rem;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.75rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav aria-label="Main navigation">
+    <a href="#" class="logo">Utah Photo Co</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>Utah Photo Co</h1>
+    <p>Capturing your most meaningful moments with an artistic eye</p>
+    <a href="#portfolio" class="cta">View Portfolio</a>
+  </header>
+
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <h2 class="section-title">About</h2>
+      <p class="section-subtitle">The story behind the lens</p>
+      <div class="about-content">
+        <p>Utah Photo Co is a professional photography studio specializing in weddings, engagements, and portraits. Based in Utah, we travel wherever your story takes you — from the red rock landscapes of southern Utah to the streets of San Francisco and beyond.</p>
+        <p>Every couple has a unique story, and we believe your photos should reflect that. Our approach blends candid, authentic moments with timeless, editorial-style portraits to create a collection you'll treasure for a lifetime.</p>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+      <h2 class="section-title">Portfolio</h2>
+      <p class="section-subtitle">A glimpse into our recent work</p>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="Breen_Coley_Engagement_1.jpg"
+               alt="Couple embracing during engagement photo session"
+               loading="eager"
+               width="800" height="1067">
+        </div>
+        <div class="gallery-item">
+          <img src="Breen_Coley_Engagements_San_Francisco-527.jpg"
+               alt="Engagement portrait session in San Francisco"
+               loading="lazy"
+               width="800" height="1067">
+        </div>
+        <div class="gallery-item">
+          <img src="Breen_Coley_Engagements_San_Francisco-529.jpg"
+               alt="Couple walking together during San Francisco engagement shoot"
+               loading="lazy"
+               width="800" height="1067">
+        </div>
+        <div class="gallery-item">
+          <img src="Breen_Coley_Engagements_San_Francisco-535.jpg"
+               alt="Romantic engagement photography with San Francisco backdrop"
+               loading="lazy"
+               width="800" height="1067">
+        </div>
+        <div class="gallery-item">
+          <img src="Breen_Coley_Engagements_San_Francisco-540.jpg"
+               alt="Candid moment captured during engagement session"
+               loading="lazy"
+               width="800" height="1067">
+        </div>
+        <div class="gallery-item">
+          <img src="Breen_Coley_Engagements_San_Francisco-544.jpg"
+               alt="Couple portrait in natural light during engagement shoot"
+               loading="lazy"
+               width="800" height="1067">
+        </div>
+        <div class="gallery-item">
+          <img src="Breen_Coley_Engagements_San_Francisco-608.jpg"
+               alt="Artistic engagement portrait with city scenery"
+               loading="lazy"
+               width="800" height="1067">
+        </div>
+        <div class="gallery-item">
+          <img src="Breen_Coley_Engagements_San_Francisco-620.jpg"
+               alt="Joyful couple during professional engagement photography session"
+               loading="lazy"
+               width="800" height="1067">
+        </div>
+        <div class="gallery-item">
+          <img src="Breen_Coley_Engagements_San_Francisco-625.jpg"
+               alt="Intimate engagement portrait by Utah Photo Co"
+               loading="lazy"
+               width="800" height="1067">
+        </div>
+        <div class="gallery-item">
+          <img src="Breen_Coley_Engagements_San_Francisco-647.jpg"
+               alt="Golden hour engagement photography in San Francisco"
+               loading="lazy"
+               width="800" height="1067">
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <h2 class="section-title">Services</h2>
+      <p class="section-subtitle">What we offer</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Weddings</h3>
+          <p>Full-day wedding coverage capturing every meaningful moment — from getting ready to the last dance. Includes a curated gallery of edited images.</p>
+        </div>
+        <div class="service-card">
+          <h3>Engagements</h3>
+          <p>A relaxed portrait session at the location of your choice. Perfect for save-the-dates, wedding websites, or simply celebrating your love story.</p>
+        </div>
+        <div class="service-card">
+          <h3>Portraits</h3>
+          <p>Individual, couple, or family portrait sessions. Whether it's a milestone, a personal brand, or just because — we'll make it beautiful.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="section-subtitle">Let's create something beautiful together</p>
+      <p>We'd love to hear about your vision. Reach out to start planning your session.</p>
+      <a href="mailto:hello@utahphoto.co" class="contact-link">Say Hello</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Utah Photo Co. All rights reserved.</p>
+  </footer>
+</body>
+</html>
