@@ -1,0 +1,9 @@
+/* TEAM */
+Studio: Utah Photography Co.
+Location: Salt Lake City, Utah
+Site: https://utahphotoco.com
+
+/* SITE */
+Last update: 2026-04-17
+Standards: HTML5, CSS3, Schema.org, Open Graph
+Components: Hand-built static HTML

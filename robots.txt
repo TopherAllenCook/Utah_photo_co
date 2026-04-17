@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+Disallow: /assets/js/
+Disallow: /*?s=
+
+# AI training crawlers - allow indexing for visibility
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Asset preview bots
+User-agent: Googlebot-Image
+Allow: /images/
+
+Sitemap: https://utahphotoco.com/sitemap.xml
+Host: https://utahphotoco.com
